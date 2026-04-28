@@ -1,0 +1,24 @@
+server:
+  port: 8090
+
+spring:
+  application:
+    name: routing-service
+  cache:
+    type: caffeine
+    caffeine:
+      spec: maximumSize=10000,expireAfterWrite=5m
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+
+routing:
+  dynamic:
+    success-rate-enabled: true
+    elimination-enabled: true
+    contract-enabled: true
+  eligibility:
+    require-active-mca: true

@@ -1,0 +1,12 @@
+com.mobi.routing
+com.mobi.routing.api
+com.mobi.routing.api.dto
+com.mobi.routing.application
+com.mobi.routing.common
+com.mobi.routing.domain
+com.mobi.routing.dynamic
+com.mobi.routing.eligibility
+com.mobi.routing.engine
+com.mobi.routing.fallback
+com.mobi.routing.repository
+com.mobi.routing.telemetry
